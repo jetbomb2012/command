@@ -2,6 +2,7 @@
 layout: post
 title: 第八號詔書
 date: 2026-11-28 20:33:00 +0800
+image: castle-command-emblems.svg
 permalink: /blog/eighth-decree/
 description: 命古堡全體成員每日晨時八時閱讀詔書
 ---
@@ -19,6 +20,8 @@ description: 命古堡全體成員每日晨時八時閱讀詔書
 **副本：古堡議政處、各所屬單位存檔。**
 
 <h2 style="text-align:center; color:#9b2118; letter-spacing:.25em;">欽此</h2>
+
+<p style="text-align:center;"><img src="{{ '/assets/img/castle-command-emblems.svg' | relative_url }}" alt="古堡銀色徽記與朱紅永生不朽印章，附古堡命令中心及網址落款" style="width:100%; max-width:900px; height:auto;"></p>
 
 <p style="text-align:center;">古堡詔令公布欄 — 公開詔書</p>
 
