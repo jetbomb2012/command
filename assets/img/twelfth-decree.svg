@@ -6,6 +6,24 @@
 <rect x="310" y="220" width="580" height="76" rx="12" fill="#fff0c8" stroke="#8c2012" stroke-width="5"/><text x="600" y="276" text-anchor="middle" font-family="serif" font-size="48" font-weight="bold" fill="#58130d">古堡詔字第十二號</text>
 <g font-family="serif" fill="#26180e"><text x="95" y="365" font-size="37" font-weight="bold">奉天承運，古堡詔令。</text><text x="95" y="430" font-size="34" font-weight="bold">受文者：全體古堡成員及所屬各單位。</text><text x="95" y="510" font-size="38" font-weight="bold">主　文：</text><text x="95" y="575" font-size="34">凡古堡所屬，必須建立個人或職務專屬帳戶，</text><text x="95" y="630" font-size="34">並至古堡行政中心完成註冊，以統一身分、</text><text x="95" y="685" font-size="34">權限及所屬資料管理。</text><text x="95" y="775" font-size="38" font-weight="bold">執行事項：</text><text x="95" y="845" font-size="32">一、全體所屬均應建立帳戶，不得冒用他人身分。</text><text x="95" y="915" font-size="32">二、至「古堡行政中心」辦理帳戶註冊。</text><text x="95" y="985" font-size="32">三、依職務填報資料，並妥善保管帳戶憑證。</text><text x="95" y="1055" font-size="32">四、各單位主管協助所屬完成註冊及名冊建置。</text><text x="95" y="1125" font-size="32">五、帳戶權限依職掌核定，異動時應即更新。</text></g>
 <rect x="82" y="1195" width="1036" height="85" rx="14" fill="#fff0c8" stroke="#9a5c19" stroke-width="4"/><text x="110" y="1248" font-family="serif" font-size="29" font-weight="bold" fill="#301b0d">副本：古堡大總管、古堡行政中心、各部門主管存檔。</text>
-<rect x="155" y="1320" width="400" height="300" fill="#050505" stroke="#c8962c" stroke-width="8"/><rect x="170" y="1335" width="370" height="270" fill="none" stroke="#d9ac48" stroke-width="3"/><path d="M355 1360 L475 1430 L475 1555 L355 1620 L235 1555 L235 1430 Z" fill="none" stroke="#d7dce0" stroke-width="10"/><path d="M255 1490 Q305 1445 355 1490 Q305 1535 255 1490 M455 1490 Q405 1445 355 1490 Q405 1535 455 1490" fill="none" stroke="#d7dce0" stroke-width="8"/><text x="355" y="1575" font-family="serif" font-size="23" fill="#fff" text-anchor="middle">28825252.VIP</text><text x="355" y="1608" font-family="serif" font-size="22" fill="#f5d67d" text-anchor="middle">古堡行政中心</text>
-<rect x="645" y="1320" width="400" height="300" rx="30" fill="#b51e16" stroke="#d43b28" stroke-width="8"/><rect x="667" y="1342" width="356" height="256" rx="18" fill="none" stroke="#ffe4b1" stroke-width="7"/><text x="845" y="1440" text-anchor="middle" font-family="serif" font-size="68" font-weight="bold" fill="#fff0d0">帳戶註冊</text><text x="845" y="1525" text-anchor="middle" font-family="serif" font-size="48" font-weight="bold" fill="#fff0d0">身分建制</text><text x="845" y="1575" text-anchor="middle" font-family="serif" font-size="23" fill="#fff0d0">古堡行政中心</text>
-<text x="600" y="1690" text-anchor="middle" font-family="serif" font-size="82" font-weight="bold" fill="#9d1b12">欽此</text><text x="600" y="1735" text-anchor="middle" font-family="serif" font-size="26" fill="#2a170c">古堡詔令公布欄 — 公開詔書</text><rect x="70" y="1748" width="1060" height="40" rx="16" fill="url(#red)" stroke="url(#gold)" stroke-width="4"/><text x="600" y="1779" text-anchor="middle" font-family="serif" font-size="29" font-weight="bold" fill="#ffe18a">永生不朽・替天行道・匡復大德・代天巡狩</text></svg>
+<!-- left silver emblem -->
+<rect x="155" y="1320" width="400" height="300" fill="#050505" stroke="#c8962c" stroke-width="8"/>
+<rect x="170" y="1335" width="370" height="270" fill="none" stroke="#d9ac48" stroke-width="3"/>
+<path d="M355 1360 L475 1430 L475 1555 L355 1620 L235 1555 L235 1430 Z" fill="none" stroke="url(#silver)" stroke-width="10"/>
+<path d="M355 1388 C315 1440 315 1480 355 1505 C395 1480 395 1440 355 1388 M255 1490 Q305 1445 355 1490 Q305 1535 255 1490 M455 1490 Q405 1445 355 1490 Q405 1535 455 1490 M355 1590 Q315 1540 355 1505 Q395 1540 355 1590" fill="none" stroke="url(#silver)" stroke-width="8"/>
+<rect x="325" y="1460" width="60" height="60" fill="none" stroke="url(#silver)" stroke-width="8"/>
+<path d="M355 1462 L365 1482 L385 1490 L365 1498 L355 1518 L345 1498 L325 1490 L345 1482Z" fill="url(#gold)"/>
+<text x="355" y="1575" font-family="serif" font-size="23" fill="#fff" text-anchor="middle">https://28825252.vip</text>
+<text x="355" y="1608" font-family="serif" font-size="22" fill="#f5d67d" text-anchor="middle">古堡命令中心</text>
+<!-- right red seal -->
+<rect x="645" y="1320" width="400" height="300" rx="30" fill="#b51e16" stroke="#d43b28" stroke-width="8"/>
+<rect x="667" y="1342" width="356" height="256" rx="18" fill="none" stroke="#ffe4b1" stroke-width="7"/>
+<text x="845" y="1435" text-anchor="middle" font-family="serif" font-size="68" font-weight="bold" fill="#fff0d0">古堡永生</text>
+<text x="845" y="1510" text-anchor="middle" font-family="serif" font-size="68" font-weight="bold" fill="#fff0d0">不朽受命</text>
+<text x="845" y="1560" text-anchor="middle" font-family="serif" font-size="23" fill="#fff0d0">古堡命令中心</text>
+<text x="845" y="1590" text-anchor="middle" font-family="sans-serif" font-size="20" fill="#fff0d0">https://28825252.vip</text>
+<text x="600" y="1690" text-anchor="middle" font-family="serif" font-size="82" font-weight="bold" fill="#9d1b12">欽此</text>
+<text x="600" y="1735" text-anchor="middle" font-family="serif" font-size="26" fill="#2a170c">古堡詔令公布欄 — 公開詔書</text>
+<rect x="70" y="1748" width="1060" height="40" rx="16" fill="url(#red)" stroke="url(#gold)" stroke-width="4"/>
+<text x="600" y="1779" text-anchor="middle" font-family="serif" font-size="29" font-weight="bold" fill="#ffe18a">永生不朽・替天行道・匡復大德・代天巡狩</text>
+</svg>
