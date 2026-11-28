@@ -2,7 +2,7 @@
 layout: post
 title: 第十五號詔書
 date: 2026-11-29 05:59:00 +0800
-image: thirteenth-decree.svg
+image: fifteenth-decree.svg
 permalink: /blog/fifteenth-decree/
 description: 命古堡所屬人員三日內完成古堡詔令及行政中心帳號註冊，並發表至少二十字意見
 ---
