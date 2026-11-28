@@ -2,6 +2,7 @@
 layout: post
 title: 第五號詔書
 date: 2026-11-28 19:40:00 +0800
+image: fifth-decree-test.svg
 ---
 
 奉天承運，古堡詔令。
