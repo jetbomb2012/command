@@ -1,0 +1,31 @@
+---
+layout: post
+title: 第八號詔書
+date: 2026-11-28 20:33:00 +0800
+permalink: /blog/eighth-decree/
+description: 命古堡全體成員每日晨時八時閱讀詔書
+---
+
+奉天承運，古堡詔令。
+
+**古堡詔字第 008 號**
+
+**受文者：全體古堡成員及所屬各單位。**
+
+**主文：**
+
+命古堡全體成員，每日晨時 08:00 必讀詔書，知悉最新詔令與共同規範，並依令辦理，不得怠忽。
+
+**副本：古堡議政處、各所屬單位存檔。**
+
+<h2 style="text-align:center; color:#9b2118; letter-spacing:.25em;">欽此</h2>
+
+<p style="text-align:center;">古堡詔令公布欄 — 公開詔書</p>
+
+<div style="text-align:center; margin:1.5em 0; padding:1em .5em; background:#4b100d; color:#f4d47a; border:3px double #c99a35; border-radius:12px; font-size:1.25em; font-weight:bold; letter-spacing:.08em;">
+永生不朽・替天行道・匡復大德・代天巡狩
+</div>
+
+發布者：文師爺  
+核准者：包大人  
+發布日期：2026年11月28日
