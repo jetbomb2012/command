@@ -1,0 +1,41 @@
+title: 新黑澀會(包大人命令中心)
+description: Long Form Jekyll theme built with SASS
+
+url: https://jetbomb2012.github.io
+# Only necessary when hosting your site in a sub-directory. Project sites hosted on GitHub Pages are the common use-case of this variable.
+baseurl: /command # GitHub Pages project site
+paginate_path: "blog/page:num/"
+permalink: blog/:title/
+
+# Header Option
+# header: large
+
+sass:
+    style: compressed
+
+markdown: kramdown
+highlighter: rouge
+plugins: [jekyll-paginate]
+paginate: 5
+
+navigation:
+    - title: Home
+      url: /index.html
+    - title: About
+      url: /about
+    - title: Contact
+      url: /contact
+
+social:
+    github: 
+    twitter: 
+    facebook: 
+    email: jetbomb2012@gmail.com
+    linkedin: 
+    youtube: 
+    tumblr: 
+
+google_analytics: "UA-58263416-1"
+
+disqus:
+    shortname: 
