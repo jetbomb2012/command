@@ -7,7 +7,7 @@ title: 古堡大旗
   <h1 class="pageTitle">古堡大旗</h1>
 
   <figure class="castle-flag">
-    <img src="{{ '/assets/img/castle-flag.png' | relative_url }}" alt="古堡黑金雙龍大旗與古堡神盾徽記">
+    <img src="{{ '/flag.jpg' | relative_url }}" alt="古堡大旗">
     <figcaption>古堡大旗｜古堡神盾</figcaption>
   </figure>
 
@@ -26,7 +26,7 @@ title: 古堡大旗
 <style>
 .castle-about { color: #f2f0e9; }
 .castle-about .castle-flag { margin: 1.5rem 0 1rem; text-align: center; }
-.castle-about .castle-flag img { display: block; width: 100%; height: auto; margin: 0 auto; }
+.castle-about .castle-flag img { display: block; width: 100%; max-width: 900px; height: auto; margin: 0 auto; }
 .castle-about .castle-flag figcaption { margin-top: .5rem; color: #c9a45b; font-size: .95rem; }
 .castle-about .castle-motto { margin: 1.5rem 0 2rem; padding: 1rem .75rem; text-align: center; border: 2px solid #b58a36; background: #21130e; }
 .castle-about .castle-motto h2 { color: #d7b15d; margin-top: 0; }
