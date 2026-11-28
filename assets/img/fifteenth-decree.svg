@@ -10,5 +10,24 @@
 <text x="95" y="845" font-size="32">三、各單位負責人應督促所屬人員完成，</text><text x="125" y="900" font-size="32">並向古堡中央管理單位回報。</text>
 <text x="95" y="980" font-size="32">四、逾期未完成者，依古堡典章制度追究責任；</text><text x="125" y="1035" font-size="32">違者古堡典刑伺候！</text></g>
 <rect x="82" y="1110" width="1036" height="85" rx="14" fill="#fff0c8" stroke="#9a5c19" stroke-width="4"/><text x="110" y="1163" font-family="serif" font-size="29" font-weight="bold" fill="#301b0d">期限：2026年12月2日。副本：古堡大總管及各所屬單位。</text>
-<rect x="155" y="1230" width="890" height="300" fill="#050505" stroke="#c8962c" stroke-width="8"/><rect x="170" y="1245" width="860" height="270" fill="none" stroke="#d9ac48" stroke-width="3"/><path d="M600 1265 L770 1360 L770 1460 L600 1520 L430 1460 L430 1360 Z" fill="none" stroke="#d7dce0" stroke-width="10"/><path d="M455 1400 Q525 1340 600 1400 Q525 1460 455 1400 M745 1400 Q675 1340 600 1400 Q675 1460 745 1400" fill="none" stroke="#d7dce0" stroke-width="8"/><text x="600" y="1480" font-family="serif" font-size="30" fill="#fff" text-anchor="middle">28825252.VIP　古堡詔令公布欄</text>
-<text x="600" y="1610" text-anchor="middle" font-family="serif" font-size="82" font-weight="bold" fill="#9d1b12">欽此</text><text x="600" y="1660" text-anchor="middle" font-family="serif" font-size="26" fill="#2a170c">古堡詔令公布欄 — 公開詔書</text><rect x="70" y="1700" width="1060" height="60" rx="16" fill="url(#red)" stroke="url(#gold)" stroke-width="4"/><text x="600" y="1740" text-anchor="middle" font-family="serif" font-size="29" font-weight="bold" fill="#ffe18a">永生不朽・替天行道・匡復大德・代天巡狩</text></svg>
+<!-- left silver emblem -->
+<rect x="155" y="1320" width="400" height="300" fill="#050505" stroke="#c8962c" stroke-width="8"/>
+<rect x="170" y="1335" width="370" height="270" fill="none" stroke="#d9ac48" stroke-width="3"/>
+<path d="M355 1360 L475 1430 L475 1555 L355 1620 L235 1555 L235 1430 Z" fill="none" stroke="url(#silver)" stroke-width="10"/>
+<path d="M355 1388 C315 1440 315 1480 355 1505 C395 1480 395 1440 355 1388 M255 1490 Q305 1445 355 1490 Q305 1535 255 1490 M455 1490 Q405 1445 355 1490 Q405 1535 455 1490 M355 1590 Q315 1540 355 1505 Q395 1540 355 1590" fill="none" stroke="url(#silver)" stroke-width="8"/>
+<rect x="325" y="1460" width="60" height="60" fill="none" stroke="url(#silver)" stroke-width="8"/>
+<path d="M355 1462 L365 1482 L385 1490 L365 1498 L355 1518 L345 1498 L325 1490 L345 1482Z" fill="url(#gold)"/>
+<text x="355" y="1575" font-family="serif" font-size="23" fill="#fff" text-anchor="middle">https://28825252.vip</text>
+<text x="355" y="1608" font-family="serif" font-size="22" fill="#f5d67d" text-anchor="middle">古堡命令中心</text>
+<!-- right red seal -->
+<rect x="645" y="1320" width="400" height="300" rx="30" fill="#b51e16" stroke="#d43b28" stroke-width="8"/>
+<rect x="667" y="1342" width="356" height="256" rx="18" fill="none" stroke="#ffe4b1" stroke-width="7"/>
+<text x="845" y="1435" text-anchor="middle" font-family="serif" font-size="68" font-weight="bold" fill="#fff0d0">古堡永生</text>
+<text x="845" y="1510" text-anchor="middle" font-family="serif" font-size="68" font-weight="bold" fill="#fff0d0">不朽受命</text>
+<text x="845" y="1560" text-anchor="middle" font-family="serif" font-size="23" fill="#fff0d0">古堡命令中心</text>
+<text x="845" y="1590" text-anchor="middle" font-family="sans-serif" font-size="20" fill="#fff0d0">https://28825252.vip</text>
+<text x="600" y="1690" text-anchor="middle" font-family="serif" font-size="82" font-weight="bold" fill="#9d1b12">欽此</text>
+<text x="600" y="1735" text-anchor="middle" font-family="serif" font-size="26" fill="#2a170c">古堡詔令公布欄 — 公開詔書</text>
+<rect x="70" y="1748" width="1060" height="40" rx="16" fill="url(#red)" stroke="url(#gold)" stroke-width="4"/>
+<text x="600" y="1779" text-anchor="middle" font-family="serif" font-size="29" font-weight="bold" fill="#ffe18a">永生不朽・替天行道・匡復大德・代天巡狩</text>
+</svg>
