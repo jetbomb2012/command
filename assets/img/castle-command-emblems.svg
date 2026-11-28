@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="620" viewBox="0 0 1200 620">
+<defs>
+ <linearGradient id="silver" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff"/><stop offset=".45" stop-color="#9da6b0"/><stop offset=".7" stop-color="#fff"/><stop offset="1" stop-color="#6d737b"/></linearGradient>
+ <linearGradient id="gold" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#fff0a0"/><stop offset=".5" stop-color="#d99a22"/><stop offset="1" stop-color="#8a4b08"/></linearGradient>
+</defs>
+<rect width="1200" height="620" fill="#eee2c8"/>
+<rect x="12" y="12" width="576" height="596" rx="18" fill="#050505" stroke="#c99628" stroke-width="8"/>
+<rect x="612" y="12" width="576" height="596" rx="18" fill="#f8edda" stroke="#a51d12" stroke-width="8"/>
+<!-- silver castle emblem -->
+<path d="M300 70 L475 170 L475 365 L300 465 L125 365 L125 170 Z" fill="none" stroke="url(#silver)" stroke-width="12"/>
+<path d="M300 120 C250 195 250 265 300 300 C350 265 350 195 300 120 M150 270 C215 220 270 230 300 270 C270 310 215 320 150 270 M450 270 C385 220 330 230 300 270 C330 310 385 320 450 270 M300 420 C250 345 250 295 300 270 C350 295 350 345 300 420" fill="none" stroke="url(#silver)" stroke-width="9"/>
+<rect x="255" y="225" width="90" height="90" fill="none" stroke="url(#silver)" stroke-width="10"/>
+<path d="M300 235 L310 265 L340 275 L310 285 L300 315 L290 285 L260 275 L290 265 Z" fill="url(#gold)"/>
+<text x="300" y="520" fill="url(#gold)" font-size="42" text-anchor="middle" font-family="serif" font-weight="bold">古堡命令中心</text>
+<text x="300" y="565" fill="#eee" font-size="29" text-anchor="middle" font-family="sans-serif">https://28825252.vip</text>
+<!-- red seal -->
+<rect x="680" y="60" width="440" height="370" rx="35" fill="#f8edda" stroke="#c51e16" stroke-width="24" stroke-dasharray="5 3"/>
+<rect x="705" y="85" width="390" height="320" rx="18" fill="none" stroke="#bd2017" stroke-width="9"/>
+<path d="M735 150 Q790 85 850 145 Q900 80 965 145 Q1020 85 1065 150" fill="none" stroke="#bd2017" stroke-width="12"/>
+<path d="M825 150 L825 120 L855 120 L855 150 M845 120 L845 100 L875 100 L875 120 M875 150 L875 120 L905 120 L905 150" fill="none" stroke="#bd2017" stroke-width="10"/>
+<text x="810" y="275" fill="#b51d14" font-size="95" text-anchor="middle" font-family="serif" font-weight="bold">古堡</text>
+<text x="990" y="275" fill="#b51d14" font-size="95" text-anchor="middle" font-family="serif" font-weight="bold">永生</text>
+<text x="810" y="375" fill="#b51d14" font-size="95" text-anchor="middle" font-family="serif" font-weight="bold">命令</text>
+<text x="990" y="375" fill="#b51d14" font-size="95" text-anchor="middle" font-family="serif" font-weight="bold">不朽</text>
+<text x="900" y="485" fill="#7d160f" font-size="42" text-anchor="middle" font-family="serif" font-weight="bold">古堡命令中心</text>
+<text x="900" y="535" fill="#7d160f" font-size="29" text-anchor="middle" font-family="sans-serif">https://28825252.vip</text>
+</svg>
