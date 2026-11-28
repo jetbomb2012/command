@@ -2,7 +2,7 @@
 layout: post
 title: 第十四號詔書
 date: 2026-11-29 01:37:00 +0800
-image: thirteenth-decree.svg
+image: fourteenth-decree.svg
 permalink: /blog/fourteenth-decree/
 description: 命諸大員於2026年11月30日上午10時10分覲見議事
 ---
