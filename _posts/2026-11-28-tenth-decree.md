@@ -2,7 +2,7 @@
 layout: post
 title: 第十號詔書
 date: 2026-11-28 21:14:00 +0800
-image: castle-command-emblems.svg
+image: tenth-decree.svg
 permalink: /blog/tenth-decree/
 description: 明定宣旨、聽詔、聴令均為同意，聞令即依序登詔於古堡命令中心
 ---
@@ -20,8 +20,6 @@ description: 明定宣旨、聽詔、聴令均為同意，聞令即依序登詔�
 **副本：古堡議政處、古堡大總管、各所屬單位存檔。**
 
 <h2 style="text-align:center; color:#9b2118; letter-spacing:.25em;">欽此</h2>
-
-<p style="text-align:center;"><img src="{{ '/assets/img/castle-command-emblems.svg' | relative_url }}" alt="古堡銀色徽記與朱紅永生不朽印章，附古堡命令中心及網址落款" style="width:100%; max-width:900px; height:auto;"></p>
 
 <p style="text-align:center;">古堡詔令公布欄 — 公開詔書</p>
 
