@@ -7,6 +7,7 @@ title: 詔令公布欄
 	<h1 class="pageTitle">詔令公布欄</h1>
 	<div class="posts noList">
 		{%- for post in paginator.posts -%}
+		{%- if post.title and post.title != '' -%}
 		<article>
 			<span class="date">{{ post.date | date: '%B %d, %Y' }}</span>
 			<h3>
@@ -17,6 +18,7 @@ title: 詔令公布欄
 				post.excerpt | strip_html }}{%- endif -%}
 			</p>
 		</article>
+		{%- endif -%}
 		{%- endfor -%}
 	</div>
 	<!-- Pagination links -->
