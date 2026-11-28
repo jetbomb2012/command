@@ -1,7 +1,8 @@
 ---
 layout: post
 title: 第六號詔書
-date: 2026-11-28 20:20:00 +0800
+date: 2026-11-28 19:50:00 +0800
+permalink: /blog/sixth-decree/
 description: 正式確立古堡詔令最佳標準模版
 ---
 
