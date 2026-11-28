@@ -1,24 +1,35 @@
 ---
 layout: default
-title: 新黑澀會
+title: 古堡大旗
 ---
 
-<div class="post">
-	<h1 class="pageTitle">使命為稱霸戲谷</h1>
-	<img src="{{ '/assets/img/touring.jpg' | relative_url }}" alt="">
-	<p class="intro">預訂於2024年年中, 成為戲谷前三大公會之一</p>
-	
-	<h2>Features</h2>
-	<ul>
-		<li>Built with the <a href="https://github.com/jekyll/jekyll-sass-converter">Jekyll SASS convertor</a> plugin</li>
-  		<li>SVG Social Icons from <a href="http://customizr.net/icons/">Customizr</a></li>
-  		<li><a href="http://responsive-nav.com/">Responsive Nav Menu</a></li>
-  		<li><a href="https://github.com/snaptortoise/jekyll-rss-feeds">XML Feed for RSS Readers</a></li>
-  		<li>Contact Form via <a href="http://formspree.io/">Formspree</a></li>
-      <li>5 Post Loop with excerpt on Home Page</li>
-  		<li>Previous / Next Post Navigation</li>
-      <li>Estimated Reading Time for posts</li>
-  		<li><a href="https://github.com/adobe-webplatform/dropcap.js">Drop Cap</a> on posts</li>
-  		<li><a href="http://typecast.com/blog/a-more-modern-scale-for-web-typography">A Better Type Scale</a></li>
-  	</ul>
+<div class="post castle-about">
+  <h1 class="pageTitle">古堡大旗</h1>
+
+  <figure class="castle-flag">
+    <img src="{{ '/assets/img/castle-flag.png' | relative_url }}" alt="古堡黑金雙龍大旗與古堡神盾徽記">
+    <figcaption>古堡大旗｜古堡神盾</figcaption>
+  </figure>
+
+  <section class="castle-motto">
+    <h2>古堡十六字宗旨</h2>
+    <p>永生不朽　替天行道<br>匡復大德　代天巡狩</p>
+  </section>
+
+  <section>
+    <h2>古堡簡介</h2>
+    <p>古堡神盾（包大人命令中心）為古堡之最高指揮中樞，統籌古堡艦隊、行政治理、技術建設、情報安全與對外聯繫，推動「古堡萬世永生計畫」。</p>
+    <p>以實現生命長存、記憶永存、家業永續、古堡永續制度為長遠目標。</p>
+  </section>
 </div>
+
+<style>
+.castle-about { color: #f2f0e9; }
+.castle-about .castle-flag { margin: 1.5rem 0 1rem; text-align: center; }
+.castle-about .castle-flag img { display: block; width: 100%; height: auto; margin: 0 auto; }
+.castle-about .castle-flag figcaption { margin-top: .5rem; color: #c9a45b; font-size: .95rem; }
+.castle-about .castle-motto { margin: 1.5rem 0 2rem; padding: 1rem .75rem; text-align: center; border: 2px solid #b58a36; background: #21130e; }
+.castle-about .castle-motto h2 { color: #d7b15d; margin-top: 0; }
+.castle-about .castle-motto p { color: #f1d17b; font-size: clamp(1.15rem, 4vw, 1.8rem); line-height: 1.9; letter-spacing: .08em; }
+.castle-about section h2 { color: #36a36c; }
+</style>
