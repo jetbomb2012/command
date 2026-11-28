@@ -7,7 +7,7 @@ title: 古堡大旗
   <h1 class="pageTitle">古堡大旗</h1>
 
   <figure class="castle-flag">
-    <img src="{{ '/flag.jpg' | relative_url }}" alt="古堡大旗" loading="eager" fetchpriority="high" decoding="async">
+    <img src="{{ '/黑金龍紋旗幟映照夕陽.png' | relative_url }}" alt="古堡大旗" loading="eager" fetchpriority="high" decoding="async">
     <figcaption>古堡大旗｜古堡神盾</figcaption>
   </figure>
 
