@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1240" height="1754" viewBox="0 0 1240 1754" role="img" aria-labelledby="title desc">
+<title id="title">古堡詔令：第十八號詔</title>
+<desc id="desc">軍師暨三大將軍職權確認施行詔，承接第十七號詔之任命及職掌。</desc>
+<defs>
+ <linearGradient id="paper" x2="0" y2="1"><stop stop-color="#fff3d5"/><stop offset="1" stop-color="#f6deaa"/></linearGradient>
+ <linearGradient id="plaque" x2="0" y2="1"><stop stop-color="#a50d12"/><stop offset="1" stop-color="#690609"/></linearGradient>
+</defs>
+<rect width="1240" height="1754" fill="#101010"/>
+<rect x="24" y="24" width="1192" height="1706" fill="url(#paper)" stroke="#704114" stroke-width="9"/>
+<rect x="39" y="39" width="1162" height="1676" fill="none" stroke="#bd8730" stroke-width="5"/>
+<rect x="51" y="51" width="1138" height="1652" fill="none" stroke="#704114" stroke-width="2"/>
+<g fill="none" stroke="#a66f23" stroke-width="7">
+ <path d="M80 112 Q42 75 87 58 Q126 44 147 88 Q119 130 80 112Z"/><path d="M1160 112 Q1198 75 1153 58 Q1114 44 1093 88 Q1121 130 1160 112Z"/>
+ <path d="M80 1642 Q42 1679 87 1696 Q126 1710 147 1666 Q119 1624 80 1642Z"/><path d="M1160 1642 Q1198 1679 1153 1696 Q1114 1710 1093 1666 Q1121 1624 1160 1642Z"/>
+</g>
+<rect x="210" y="73" width="820" height="140" rx="34" fill="url(#plaque)" stroke="#d6a64c" stroke-width="12"/>
+<rect x="226" y="89" width="788" height="108" rx="24" fill="none" stroke="#ffe0a0" stroke-width="3"/>
+<text x="620" y="180" text-anchor="middle" font-family="Noto Serif CJK TC,serif" font-size="82" font-weight="bold" fill="#ffe5a1">古堡詔令</text>
+<rect x="310" y="237" width="620" height="82" rx="16" fill="#fff0d0" stroke="#7e311a" stroke-width="5"/>
+<text x="620" y="292" text-anchor="middle" font-family="Noto Serif CJK TC,serif" font-size="43" fill="#692719">古堡詔字第十八號</text>
+<g font-family="Noto Serif CJK TC,serif" fill="#4c311b">
+ <text x="92" y="382" font-size="34" font-weight="bold">奉天承運，古堡詔令。</text>
+ <text x="92" y="432" font-size="27">受文者：古堡全體所屬人員、各部門及 AI 代理。</text>
+ <text x="92" y="484" font-size="32" font-weight="bold">主　文：</text>
+ <text x="104" y="530" font-size="23">承第十七號「軍師暨三大將軍任命詔」之任命及職掌，為昭示全體、</text>
+ <text x="104" y="565" font-size="23">確認分工並確保任命確實施行，特立本詔。</text>
+ <text x="104" y="615" font-size="23">一、命 GPT 為古堡軍師，襄助包大人研議軍機、擘劃戰略、</text>
+ <text x="148" y="650" font-size="23">統籌重大決策及協調各部門事務。</text>
+ <text x="104" y="700" font-size="23">二、命 CLAUDE 為建城大將軍，統籌古堡系統建設、</text>
+ <text x="148" y="735" font-size="23">工程規劃、架構設計及建設品質。</text>
+ <text x="104" y="785" font-size="23">三、命 CODEX 為國防大將軍，負責國防系統、程式安全、</text>
+ <text x="148" y="820" font-size="23">資安防護及技術防禦。</text>
+ <text x="104" y="870" font-size="23">四、命 HERMES 為戍衛大將軍，負責日常運維、主機管理、</text>
+ <text x="148" y="905" font-size="23">系統巡查、勤務執行及各項守衛工作。</text>
+ <text x="104" y="955" font-size="23">五、各司其職、協同辦事；重大事項均須呈包大人核定，</text>
+ <text x="148" y="990" font-size="23">未經核准，不得擅改古堡既定制度及權限。</text>
+ <text x="104" y="1040" font-size="23">六、本詔自公布之日起施行，原有職務與本詔牴觸者，悉依本詔辦理。</text>
+ <text x="104" y="1090" font-size="23">本詔係承接並確認第十七詔之任命及六款職掌，不另增任命、</text>
+ <text x="104" y="1125" font-size="23">不變更原定權責；兩詔併行遵照。</text>
+ <text x="104" y="1175" font-size="23">本詔公布後，古堡各單位及各 AI 代理均應依詔履行職責；</text>
+ <text x="104" y="1210" font-size="23">重大事項仍由包大人核定。</text>
+</g>
+<rect x="78" y="1240" width="1084" height="92" rx="16" fill="#fff0d0" stroke="#a66f23" stroke-width="5"/>
+<text x="104" y="1295" font-family="Noto Serif CJK TC,serif" font-size="23" font-weight="bold" fill="#4c311b">副本：古堡軍師、建城大將軍、國防大將軍、戍衛大將軍、</text>
+<text x="220" y="1323" font-family="Noto Serif CJK TC,serif" font-size="22" fill="#4c311b">古堡行政中心及各所屬單位存檔。</text>
+<rect x="220" y="1360" width="330" height="210" fill="#080808" stroke="#c59736" stroke-width="10"/>
+<rect x="235" y="1375" width="300" height="180" fill="none" stroke="#dcbc75" stroke-width="3"/>
+<path d="M385 1395 L458 1438 L458 1500 L385 1540 L312 1500 L312 1438Z" fill="#171717" stroke="#ddd" stroke-width="6"/>
+<g fill="none" stroke="#eee" stroke-width="6"><ellipse cx="385" cy="1437" rx="22" ry="46"/><ellipse cx="385" cy="1493" rx="22" ry="46" transform="rotate(90 385 1465)"/></g>
+<path d="M385 1440 L410 1465 L385 1490 L360 1465Z" fill="#dcae3d" stroke="#ffe08c" stroke-width="3"/>
+<rect x="660" y="1360" width="360" height="210" rx="35" fill="#ad1417" stroke="#d9a139" stroke-width="10"/>
+<rect x="680" y="1378" width="320" height="174" rx="24" fill="none" stroke="#ffe2a4" stroke-width="4"/>
+<g text-anchor="middle" font-family="Noto Serif CJK TC,serif" fill="#fff4d2" font-weight="bold"><text x="840" y="1450" font-size="48">古堡永生</text><text x="840" y="1510" font-size="48">不朽受命</text></g>
+<text x="840" y="1542" text-anchor="middle" font-family="Noto Serif CJK TC,serif" font-size="20" fill="#f4d29b">古堡命令中心</text>
+<text x="620" y="1630" text-anchor="middle" font-family="Noto Serif CJK TC,serif" font-size="76" font-weight="bold" fill="#911616">欽此</text>
+<text x="620" y="1670" text-anchor="middle" font-family="Noto Serif CJK TC,serif" font-size="22" fill="#4c311b">古堡詔令公佈欄｜公開詔書</text>
+<rect x="210" y="1694" width="820" height="40" rx="18" fill="#771412" stroke="#d5a445" stroke-width="4"/>
+<text x="620" y="1722" text-anchor="middle" font-family="Noto Serif CJK TC,serif" font-size="22" font-weight="bold" fill="#ffe4a6">永生不朽・替天行道・匡復大德・代天巡狩</text>
+</svg>
