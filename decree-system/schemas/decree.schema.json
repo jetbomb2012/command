@@ -1,0 +1,20 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Castle Decree",
+  "type": "object",
+  "required": ["id","number","date","title","recipients","body","copies","status"],
+  "properties": {
+    "id": {"type":"string","pattern":"^castle-[0-9]{4}-[0-9]{8}$"},
+    "number": {"type":"integer","minimum":1},
+    "date": {"type":"string","minLength":8},
+    "title": {"type":"string","minLength":1},
+    "recipients": {"type":"string","minLength":1},
+    "opening": {"type":"string"},
+    "body": {"type":"array","minItems":1,"items":{"type":"string","minLength":1}},
+    "copies": {"type":"string","minLength":1},
+    "status": {"enum":["DRAFT","APPROVED","PUBLISHED","SUPERSEDED"]},
+    "approval": {"type":["object","null"]},
+    "release": {"type":["object","null"]}
+  },
+  "additionalProperties":false
+}
