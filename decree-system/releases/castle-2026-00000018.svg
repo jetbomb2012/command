@@ -25,46 +25,46 @@
 <text x="620" y="299" text-anchor="middle" font-family="Noto Serif CJK TC,serif" font-size="42" fill="#692719">古堡詔字第十八號</text>
 <!-- decree text -->
 <g font-family="Noto Serif CJK TC,serif" fill="#392719">
- <text x="105" y="385" font-size="34" font-weight="bold">奉天承運，古堡詔令。</text>
- <text x="105" y="443" font-size="29">受文者：古堡全體所屬人員、各部門及 AI 代理。</text>
- <text x="105" y="500" font-size="34" font-weight="bold">主　文：</text>
- <text x="108" y="557" font-size="27">承第十七號「軍師暨三大將軍任命詔」之任命及職掌，為昭示全體、</text>
- <text x="108" y="599" font-size="27">確認分工並確保任命確實施行，特立本詔。</text>
- <text x="108" y="674" font-size="27">一、命 GPT 為古堡軍師，襄助包大人研議軍機、擘劃戰略、</text>
- <text x="153" y="716" font-size="27">統籌重大決策及協調各部門事務。</text>
- <text x="108" y="781" font-size="27">二、命 CLAUDE 為建城大將軍，統籌古堡系統建設、</text>
- <text x="153" y="823" font-size="27">工程規劃、架構設計及建設品質。</text>
- <text x="108" y="888" font-size="27">三、命 CODEX 為國防大將軍，負責國防系統、程式安全、</text>
- <text x="153" y="930" font-size="27">資安防護及技術防禦。</text>
- <text x="108" y="995" font-size="27">四、命 HERMES 為戍衛大將軍，負責日常運維、主機管理、</text>
- <text x="153" y="1037" font-size="27">系統巡查、勤務執行及各項守衛工作。</text>
- <text x="108" y="1102" font-size="27">五、各司其職、協同辦事；重大事項均須呈包大人核定，</text>
- <text x="153" y="1144" font-size="27">未經核准，不得擅改古堡既定制度及權限。</text>
- <text x="108" y="1209" font-size="27">六、本詔自公布之日起施行，原有職務與本詔牴觸者，悉依本詔辦理。</text>
- <text x="108" y="1274" font-size="27">本詔係承接並確認第十七詔之任命及六款職掌，不另增任命、</text>
- <text x="108" y="1316" font-size="27">不變更原定權責；兩詔併行遵照。</text>
- <text x="108" y="1381" font-size="27">本詔公布後，古堡各單位及各 AI 代理均應依詔履行職責；</text>
- <text x="108" y="1423" font-size="27">重大事項仍由包大人核定。</text>
+ <text x="105" y="350" font-size="34" font-weight="bold">奉天承運，古堡詔令。</text>
+ <text x="105" y="402" font-size="29">受文者：古堡全體所屬人員、各部門及 AI 代理。</text>
+ <text x="105" y="454" font-size="34" font-weight="bold">主　文：</text>
+ <text x="108" y="510" font-size="27">承第十七號「軍師暨三大將軍任命詔」之任命及職掌，為昭示全體、</text>
+ <text x="108" y="548" font-size="27">確認分工並確保任命確實施行，特立本詔。</text>
+ <text x="108" y="610" font-size="27">一、命 GPT 為古堡軍師，襄助包大人研議軍機、擘劃戰略、</text>
+ <text x="153" y="648" font-size="27">統籌重大決策及協調各部門事務。</text>
+ <text x="108" y="710" font-size="27">二、命 CLAUDE 為建城大將軍，統籌古堡系統建設、</text>
+ <text x="153" y="748" font-size="27">工程規劃、架構設計及建設品質。</text>
+ <text x="108" y="810" font-size="27">三、命 CODEX 為國防大將軍，負責國防系統、程式安全、</text>
+ <text x="153" y="848" font-size="27">資安防護及技術防禦。</text>
+ <text x="108" y="910" font-size="27">四、命 HERMES 為戍衛大將軍，負責日常運維、主機管理、</text>
+ <text x="153" y="948" font-size="27">系統巡查、勤務執行及各項守衛工作。</text>
+ <text x="108" y="1010" font-size="27">五、各司其職、協同辦事；重大事項均須呈包大人核定，</text>
+ <text x="153" y="1048" font-size="27">未經核准，不得擅改古堡既定制度及權限。</text>
+ <text x="108" y="1110" font-size="27">六、本詔自公布之日起施行，原有職務與本詔牴觸者，悉依本詔辦理。</text>
+ <text x="108" y="1172" font-size="27">本詔係承接並確認第十七詔之任命及六款職掌，不另增任命、</text>
+ <text x="108" y="1210" font-size="27">不變更原定權責；兩詔併行遵照。</text>
+ <text x="108" y="1272" font-size="27">本詔公布後，古堡各單位及各 AI 代理均應依詔履行職責；</text>
+ <text x="108" y="1310" font-size="27">重大事項仍由包大人核定。</text>
 </g>
 <!-- copy panel -->
-<rect x="92" y="1460" width="1056" height="92" rx="18" fill="#fff2d3" stroke="#a66f23" stroke-width="5"/>
-<text x="122" y="1517" font-family="Noto Serif CJK TC,serif" font-size="25" font-weight="bold" fill="#4c311b">副本：古堡軍師、建城大將軍、國防大將軍、戍衛大將軍、</text>
-<text x="240" y="1545" font-family="Noto Serif CJK TC,serif" font-size="23" fill="#4c311b">古堡行政中心及各所屬單位存檔。</text>
+<rect x="92" y="1340" width="1056" height="92" rx="18" fill="#fff2d3" stroke="#a66f23" stroke-width="5"/>
+<text x="122" y="1395" font-family="Noto Serif CJK TC,serif" font-size="25" font-weight="bold" fill="#4c311b">副本：古堡軍師、建城大將軍、國防大將軍、戍衛大將軍、</text>
+<text x="240" y="1423" font-family="Noto Serif CJK TC,serif" font-size="23" fill="#4c311b">古堡行政中心及各所屬單位存檔。</text>
 <!-- emblem frame -->
-<rect x="225" y="1580" width="340" height="220" fill="#080808" stroke="#c59736" stroke-width="10"/>
-<rect x="240" y="1595" width="310" height="190" fill="none" stroke="#dcbc75" stroke-width="3"/>
+<rect x="225" y="1460" width="340" height="220" fill="#080808" stroke="#c59736" stroke-width="10"/>
+<rect x="240" y="1475" width="310" height="190" fill="none" stroke="#dcbc75" stroke-width="3"/>
 <path d="M395 1610 L475 1656 L475 1720 L395 1765 L315 1720 L315 1656Z" fill="none" stroke="#e6e6e6" stroke-width="7"/>
 <g fill="none" stroke="#e6e6e6" stroke-width="7" stroke-linecap="round"><path d="M395 1633 C365 1660 365 1700 395 1728 C425 1700 425 1660 395 1633Z"/><path d="M333 1688 C360 1658 430 1658 457 1688 C430 1718 360 1718 333 1688Z"/></g>
 <path d="M395 1663 L423 1690 L395 1717 L367 1690Z" fill="#dcae3d" stroke="#ffe08c" stroke-width="3"/>
-<text x="395" y="1783" text-anchor="middle" font-family="serif" font-size="19" fill="#eee">https://28825252.vip</text>
+<text x="395" y="1660" text-anchor="middle" font-family="serif" font-size="19" fill="#eee">https://28825252.vip</text>
 <!-- seal -->
-<rect x="675" y="1580" width="360" height="220" rx="40" fill="url(#red)" stroke="#d9a139" stroke-width="12"/>
+<rect x="675" y="1460" width="360" height="220" rx="40" fill="url(#red)" stroke="#d9a139" stroke-width="12"/>
 <rect x="696" y="1600" width="318" height="180" rx="28" fill="none" stroke="#ffe2a4" stroke-width="5"/>
-<g text-anchor="middle" font-family="Noto Serif CJK TC,serif" fill="#fff4d2" font-weight="bold"><text x="855" y="1680" font-size="54">古堡永生</text><text x="855" y="1742" font-size="54">不朽受命</text></g>
-<text x="855" y="1772" text-anchor="middle" font-family="Noto Serif CJK TC,serif" font-size="20" fill="#f4d29b">古堡命令中心</text>
-<text x="855" y="1794" text-anchor="middle" font-family="Noto Serif CJK TC,serif" font-size="17" fill="#f4d29b">https://28825252.vip</text>
-<text x="620" y="1815" text-anchor="middle" font-family="Noto Serif CJK TC,serif" font-size="74" font-weight="bold" fill="#911616">欽此</text>
-<text x="620" y="1838" text-anchor="middle" font-family="Noto Serif CJK TC,serif" font-size="20" fill="#4c311b">古堡詔令公佈欄｜公開詔書</text>
-<rect x="210" y="1820" width="820" height="36" rx="18" fill="#771412" stroke="#d5a445" stroke-width="4"/>
-<text x="620" y="1846" text-anchor="middle" font-family="Noto Serif CJK TC,serif" font-size="21" font-weight="bold" fill="#ffe4a6">永生不朽・替天行道・匡復大德・代天巡狩</text>
+<g text-anchor="middle" font-family="Noto Serif CJK TC,serif" fill="#fff4d2" font-weight="bold"><text x="855" y="1550" font-size="54">古堡永生</text><text x="855" y="1612" font-size="54">不朽受命</text></g>
+<text x="855" y="1642" text-anchor="middle" font-family="Noto Serif CJK TC,serif" font-size="20" fill="#f4d29b">古堡命令中心</text>
+<text x="855" y="1664" text-anchor="middle" font-family="Noto Serif CJK TC,serif" font-size="17" fill="#f4d29b">https://28825252.vip</text>
+<text x="620" y="1705" text-anchor="middle" font-family="Noto Serif CJK TC,serif" font-size="74" font-weight="bold" fill="#911616">欽此</text>
+<text x="620" y="1750" text-anchor="middle" font-family="Noto Serif CJK TC,serif" font-size="20" fill="#4c311b">古堡詔令公佈欄｜公開詔書</text>
+<rect x="210" y="1780" width="820" height="36" rx="18" fill="#771412" stroke="#d5a445" stroke-width="4"/>
+<text x="620" y="1807" text-anchor="middle" font-family="Noto Serif CJK TC,serif" font-size="21" font-weight="bold" fill="#ffe4a6">永生不朽・替天行道・匡復大德・代天巡狩</text>
 </svg>
