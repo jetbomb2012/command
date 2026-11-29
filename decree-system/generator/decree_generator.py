@@ -84,7 +84,7 @@ def markdown(data):
 
 def render(data,outdir,font=None):
     number=int(data["number"]); ident=data["id"]
-    if not re.fullmatch(r"castle-\\d{4}-\\d{8}",ident) or int(ident.rsplit("-",1)[1])!=number:
+    if not re.fullmatch(r"castle-\d{4}-\d{8}",ident) or int(ident.rsplit("-",1)[1])!=number:
         raise ValueError("詔號 ID 格式錯誤或尾碼不一致")
     if data.get("status")!="DRAFT":
         raise ValueError("產生器只接受 DRAFT，核准及發布須走獨立流程")
