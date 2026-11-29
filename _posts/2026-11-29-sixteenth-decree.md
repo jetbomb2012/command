@@ -1,6 +1,7 @@
 ---
 layout: post
 title: 第十六號詔書
+image: sixteenth-decree.svg
 date: 2026-11-29 12:01:00 +0800
 permalink: /blog/sixteenth-decree/
 description: 明定古堡詔令及行政中心所屬人員帳戶命名與註冊原則
