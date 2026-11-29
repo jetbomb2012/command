@@ -50,18 +50,25 @@
 <rect x="92" y="1340" width="1056" height="92" rx="18" fill="#fff2d3" stroke="#a66f23" stroke-width="5"/>
 <text x="122" y="1395" font-family="Noto Serif CJK TC,serif" font-size="25" font-weight="bold" fill="#4c311b">副本：古堡軍師、建城大將軍、國防大將軍、戍衛大將軍、</text>
 <text x="240" y="1423" font-family="Noto Serif CJK TC,serif" font-size="23" fill="#4c311b">古堡行政中心及各所屬單位存檔。</text>
-<!-- emblem and seal, side by side, with clear space below for signature -->
-<rect x="225" y="1450" width="340" height="205" fill="#080808" stroke="#c59736" stroke-width="10"/>
-<rect x="240" y="1465" width="310" height="175" fill="none" stroke="#dcbc75" stroke-width="3"/>
-<path d="M395 1480 L465 1520 L465 1585 L395 1625 L325 1585 L325 1520Z" fill="none" stroke="#e6e6e6" stroke-width="7"/>
-<g fill="none" stroke="#e6e6e6" stroke-width="7" stroke-linecap="round"><path d="M395 1498 C367 1525 367 1568 395 1595 C423 1568 423 1525 395 1498Z"/><path d="M337 1547 C363 1518 427 1518 453 1547 C427 1576 363 1576 337 1547Z"/></g>
-<path d="M395 1525 L418 1548 L395 1571 L372 1548Z" fill="#dcae3d" stroke="#ffe08c" stroke-width="3"/>
-<text x="395" y="1632" text-anchor="middle" font-family="serif" font-size="16" fill="#eee">https://28825252.vip</text>
-<rect x="675" y="1450" width="360" height="205" rx="38" fill="url(#red)" stroke="#d9a139" stroke-width="12"/>
-<rect x="696" y="1470" width="318" height="165" rx="26" fill="none" stroke="#ffe2a4" stroke-width="5"/>
-<g text-anchor="middle" font-family="Noto Serif CJK TC,serif" fill="#fff4d2" font-weight="bold"><text x="855" y="1528" font-size="48">古堡永生</text><text x="855" y="1585" font-size="48">不朽受命</text></g>
-<text x="855" y="1618" text-anchor="middle" font-family="Noto Serif CJK TC,serif" font-size="17" fill="#f4d29b">古堡命令中心</text>
-<text x="620" y="1730" text-anchor="middle" font-family="Noto Serif CJK TC,serif" font-size="74" font-weight="bold" fill="#911616">欽此</text>
+<!-- emblem and seal: match decree 16 master layout -->
+<rect x="225" y="1450" width="340" height="230" fill="#080808" stroke="#c59736" stroke-width="10"/>
+<rect x="240" y="1465" width="310" height="200" fill="none" stroke="#dcbc75" stroke-width="3"/>
+<path d="M395 1482 L465 1525 L465 1595 L395 1638 L325 1595 L325 1525Z" fill="none" stroke="#e6e6e6" stroke-width="7"/>
+<g fill="none" stroke="#e6e6e6" stroke-width="7" stroke-linecap="round">
+ <path d="M395 1498 C367 1525 367 1580 395 1610 C423 1580 423 1525 395 1498Z"/>
+ <path d="M337 1560 C363 1528 427 1528 453 1560 C427 1592 363 1592 337 1560Z"/>
+</g>
+<path d="M395 1535 L420 1560 L395 1585 L370 1560Z" fill="#dcae3d" stroke="#ffe08c" stroke-width="3"/>
+<text x="395" y="1648" text-anchor="middle" font-family="serif" font-size="17" fill="#eee">https://28825252.vip</text>
+<rect x="675" y="1450" width="360" height="230" rx="40" fill="url(#red)" stroke="#d9a139" stroke-width="12"/>
+<rect x="696" y="1470" width="318" height="190" rx="26" fill="none" stroke="#ffe2a4" stroke-width="5"/>
+<g text-anchor="middle" font-family="Noto Serif CJK TC,serif" fill="#fff4d2" font-weight="bold">
+ <text x="855" y="1540" font-size="52">古堡永生</text>
+ <text x="855" y="1602" font-size="52">不朽受命</text>
+</g>
+<text x="855" y="1635" text-anchor="middle" font-family="Noto Serif CJK TC,serif" font-size="19" fill="#f4d29b">古堡命令中心</text>
+<text x="855" y="1658" text-anchor="middle" font-family="Noto Serif CJK TC,serif" font-size="16" fill="#f4d29b">https://28825252.vip</text>
+<text x="620" y="1730" text-anchor="middle" font-family="Noto Serif CJK TC,serif" font-size="76" font-weight="bold" fill="#911616">欽此</text>
 <text x="620" y="1770" text-anchor="middle" font-family="Noto Serif CJK TC,serif" font-size="20" fill="#4c311b">古堡詔令公佈欄｜公開詔書</text>
 <rect x="210" y="1792" width="820" height="42" rx="18" fill="#771412" stroke="#d5a445" stroke-width="4"/>
 <text x="620" y="1821" text-anchor="middle" font-family="Noto Serif CJK TC,serif" font-size="21" font-weight="bold" fill="#ffe4a6">永生不朽・替天行道・匡復大德・代天巡狩</text>
