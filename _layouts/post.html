@@ -4,7 +4,7 @@ layout: default
 <article class="post">
   {%- if page.image -%}
     <div class="featuredImage">
-        <img src="{{ '/assets/img/' | append: page.image | relative_url }}" alt="" />
+        <img src="{%- if page.image contains '/' -%}{{ page.image | relative_url }}{%- else -%}{{ '/assets/img/' | append: page.image | relative_url }}{%- endif -%}" alt="" />
       </div>
   {%- endif -%}
   <header>
