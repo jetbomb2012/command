@@ -7,7 +7,6 @@ description: 使用包大人核准的古堡金龍詔令原圖，驗證 GitHub Pa
 image: /華麗古堡詔令金紅海報.png
 ---
 
-![包大人核准的古堡金龍詔令正式母版]({{ '/華麗古堡詔令金紅海報.png' | relative_url }})
 
 <badge>非正式掛圖複測｜不占用正式詔號</badge>
 
