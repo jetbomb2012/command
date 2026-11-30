@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1600" viewBox="0 0 1200 1600">
+<title>古堡詔令｜第二十一號掛圖測試（非正式）</title>
+<defs>
+ <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#252b4b"/><stop offset=".55" stop-color="#7d4b49"/><stop offset="1" stop-color="#e0a15b"/></linearGradient>
+ <linearGradient id="gold" x2="0" y2="1"><stop stop-color="#fff1ad"/><stop offset=".2" stop-color="#d59a31"/><stop offset=".42" stop-color="#fff2a1"/><stop offset=".7" stop-color="#a96519"/><stop offset="1" stop-color="#f4d77b"/></linearGradient>
+ <linearGradient id="paper" x2="1" y2="1"><stop stop-color="#fff6d9"/><stop offset=".5" stop-color="#ecd39a"/><stop offset="1" stop-color="#fff0c5"/></linearGradient>
+ <linearGradient id="red" x2="0" y2="1"><stop stop-color="#8b1c17"/><stop offset="1" stop-color="#390908"/></linearGradient>
+ <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="13"/></filter>
+ <pattern id="damask" width="56" height="56" patternUnits="userSpaceOnUse"><path d="M28 3Q48 20 28 28Q8 20 28 3ZM28 28Q48 40 28 53Q8 40 28 28Z" fill="none" stroke="#b17a29" stroke-opacity=".14" stroke-width="2"/></pattern>
+ <g id="cloud" fill="none" stroke="url(#gold)" stroke-width="9" stroke-linecap="round"><path d="M0 40Q-35 0 -65 28Q-82 45 -60 57Q-42 68 -30 49Q-20 34 -37 29M0 40Q35 0 65 28Q82 45 60 57Q42 68 30 49Q20 34 37 29M-5 58Q0 80 5 58"/></g>
+ <g id="dragon" fill="none" stroke="url(#gold)" stroke-width="17" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M5 170Q-35 115 8 65Q48 15 118 45Q160 64 135 105Q112 139 82 112Q65 95 83 78Q99 63 114 81"/>
+  <path d="M15 164Q-20 190 -50 160M15 164Q-5 205 -38 205M25 150Q65 190 100 164M35 145Q80 150 108 130"/>
+  <path d="M132 103L168 78L150 116L185 128L145 139L135 170L119 137L88 145"/>
+  <path d="M125 74L151 38L154 75M103 56L91 18L122 47"/>
+ </g>
+</defs>
+<rect width="1200" height="1600" fill="url(#sky)"/>
+<g opacity=".55" fill="#f2b56a"><circle cx="160" cy="185" r="90"/><circle cx="1040" cy="170" r="115"/></g>
+<!-- castle silhouette -->
+<g fill="#252b36" stroke="#bd8a3d" stroke-width="5">
+ <path d="M0 340V160H90V215H150V110H235V340ZM965 340V110H1050V215H1110V160H1200V340Z"/>
+ <path d="M355 340V150L420 95H780L845 150V340Z"/>
+ <path d="M430 160H770V340H430Z"/>
+</g>
+<g fill="#d3a34d"><path d="M0 160h90v24H0zM150 110h85v24h-85zM965 110h85v24h-85zM1110 160h90v24h-90z"/><path d="M420 95h360v24H420z"/></g>
+<g fill="#f2d17a" font-family="serif" font-size="56" text-anchor="middle" font-weight="bold"><text x="600" y="250">古堡</text></g>
+<!-- flags -->
+<g><path d="M105 40V275" stroke="#b78a3f" stroke-width="9"/><path d="M110 48Q180 28 245 58L225 145Q170 112 110 138Z" fill="url(#red)" stroke="url(#gold)" stroke-width="5"/><path d="M1090 40V275" stroke="#b78a3f" stroke-width="9"/><path d="M1090 48Q1020 28 955 58L975 145Q1030 112 1090 138Z" fill="url(#red)" stroke="url(#gold)" stroke-width="5"/></g>
+<!-- scroll shadow and outer parchment -->
+<rect x="105" y="275" width="990" height="1200" rx="34" fill="#090909" opacity=".45" filter="url(#shadow)"/>
+<rect x="105" y="260" width="990" height="1200" rx="30" fill="url(#gold)" stroke="#6b3b12" stroke-width="10"/>
+<rect x="135" y="290" width="930" height="1140" rx="18" fill="url(#paper)" stroke="#8b571d" stroke-width="5"/>
+<rect x="150" y="305" width="900" height="1110" fill="url(#damask)"/>
+<!-- scroll rods -->
+<g fill="url(#gold)" stroke="#714315" stroke-width="5"><rect x="40" y="280" width="1120" height="65" rx="28"/><circle cx="42" cy="312" r="36"/><circle cx="1158" cy="312" r="36"/><rect x="40" y="1370" width="1120" height="65" rx="28"/><circle cx="42" cy="1402" r="36"/><circle cx="1158" cy="1402" r="36"/></g>
+<!-- dragons flank plaque -->
+<use href="#dragon" transform="translate(190 75) scale(1.15)"/>
+<use href="#dragon" transform="translate(1010 75) scale(-1.15 1.15)"/>
+<rect x="280" y="120" width="640" height="150" rx="22" fill="url(#red)" stroke="url(#gold)" stroke-width="13"/>
+<text x="600" y="220" fill="#ffe08a" font-family="serif" font-size="88" font-weight="bold" text-anchor="middle" letter-spacing="10">古堡詔令</text>
+<!-- side banners -->
+<g fill="url(#red)" stroke="url(#gold)" stroke-width="7"><path d="M35 440L155 415L145 825L90 890L35 825Z"/><path d="M1165 440L1045 415L1055 825L1110 890L1165 825Z"/></g>
+<g fill="#f7d77d" font-family="serif" font-size="62" font-weight="bold" text-anchor="middle"><text x="95" y="570">古</text><text x="95" y="650">堡</text><text x="1105" y="570">古</text><text x="1105" y="650">堡</text></g>
+<!-- guardian lions -->
+<g fill="url(#gold)" stroke="#81521c" stroke-width="7"><circle cx="95" cy="1050" r="72"/><circle cx="1105" cy="1050" r="72"/><path d="M40 1100Q95 1145 150 1100L165 1200H25Z"/><path d="M1050 1100Q1105 1145 1160 1100L1175 1200H1035Z"/></g>
+<g fill="#5b3215"><circle cx="75" cy="1040" r="10"/><circle cx="115" cy="1040" r="10"/><circle cx="1085" cy="1040" r="10"/><circle cx="1125" cy="1040" r="10"/></g>
+<!-- center scroll content -->
+<use href="#cloud" transform="translate(600 395) scale(2.0)"/>
+<circle cx="600" cy="475" r="112" fill="#fff0c4" stroke="url(#gold)" stroke-width="20"/>
+<circle cx="600" cy="475" r="91" fill="none" stroke="#9c681f" stroke-width="4" stroke-dasharray="8 8"/>
+<text x="600" y="520" text-anchor="middle" fill="#941c16" font-family="serif" font-size="148" font-weight="bold">旨</text>
+<text x="600" y="665" text-anchor="middle" fill="#8d1c16" font-family="serif" font-size="58" font-weight="bold">第二十一號掛圖測試</text>
+<text x="600" y="725" text-anchor="middle" fill="#332219" font-family="serif" font-size="42">掛圖路徑與版面顯示測試</text>
+<path d="M260 765H940" stroke="#98621f" stroke-width="4"/><path d="M570 765L600 745L630 765L600 785Z" fill="#a36d25"/>
+<g fill="#33271e" font-family="serif" text-anchor="middle">
+ <text x="600" y="835" font-size="38">奉天承運，古堡詔令。</text>
+ <text x="600" y="900" font-size="34">本圖僅供 GitHub Pages 圖片掛載測試，</text>
+ <text x="600" y="955" font-size="34">非正式詔令，不占用正式詔號。</text>
+ <text x="600" y="1020" font-size="34">本次測試確認圖片能否正確載入，</text>
+ <text x="600" y="1075" font-size="34">正式詔令仍須另行核准發布。</text>
+</g>
+<text x="600" y="1165" text-anchor="middle" fill="#a51d17" font-family="serif" font-size="60" font-weight="bold">欽此</text>
+<rect x="205" y="1200" width="175" height="135" rx="8" fill="none" stroke="#a32119" stroke-width="9"/>
+<text x="292" y="1258" text-anchor="middle" fill="#a32119" font-family="serif" font-size="44" font-weight="bold">古堡</text><text x="292" y="1310" text-anchor="middle" fill="#a32119" font-family="serif" font-size="44" font-weight="bold">之印</text>
+<text x="730" y="1280" text-anchor="middle" fill="#39271b" font-family="serif" font-size="36">古堡最高統領</text>
+<text x="730" y="1340" text-anchor="middle" fill="#39271b" font-family="serif" font-size="46" font-weight="bold">掛圖測試　非正式</text>
+<g fill="none" stroke="url(#gold)" stroke-width="12"><path d="M160 295Q200 350 160 400M1040 295Q1000 350 1040 400M160 1360Q200 1305 160 1260M1040 1360Q1000 1305 1040 1260"/></g>
+<rect x="18" y="18" width="1164" height="1564" rx="35" fill="none" stroke="url(#gold)" stroke-width="8"/>
+</svg>
