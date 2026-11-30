@@ -28,10 +28,11 @@
 	/>
 	<meta content="{{ '/about/' | absolute_url }}" property="article:author" />
 	{%- endif -%} {%- if page.image -%}
-	<meta
-		content="{{ '/assets/img/' | append:page.image | absolute_url }}"
-		property="og:image"
-	/>
+	{%- if page.image contains '/' -%}
+	<meta content="{{ page.image | absolute_url }}" property="og:image" />
+	{%- else -%}
+	<meta content="{{ '/assets/img/' | append:page.image | absolute_url }}" property="og:image" />
+	{%- endif -%}
 	{%- else -%}
 	<meta
 		content="{{ '/assets/img/touring.jpg' | absolute_url }}"
@@ -54,10 +55,11 @@
 	{%- else -%}
 	<meta name="twitter:description" content="{{ site.description }}" />
 	{%- endif -%} {%- if page.image -%}
-	<meta
-		name="twitter:image:src"
-		content="{{ '/assets/img/' | append:page.image | absolute_url }}"
-	/>
+	{%- if page.image contains '/' -%}
+	<meta name="twitter:image:src" content="{{ page.image | absolute_url }}" />
+	{%- else -%}
+	<meta name="twitter:image:src" content="{{ '/assets/img/' | append:page.image | absolute_url }}" />
+	{%- endif -%}
 	{%- else -%}
 	<meta
 		name="twitter:image:src"
