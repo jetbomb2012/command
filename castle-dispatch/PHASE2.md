@@ -12,7 +12,7 @@ The authoritative approval is a local owner-controlled file **outside the cloned
   "repository": "jetbomb2012/command",
   "approved_actions": [
     {
-      "issue": 21,
+      "issue": 123,
       "issue_updated_at": "COPY_EXACT_LATEST_GITHUB_UPDATED_AT_AT_APPROVAL_TIME",
       "operation": "host_identity_readonly"
     }
@@ -22,7 +22,7 @@ The authoritative approval is a local owner-controlled file **outside the cloned
 
 Store a review-approved copy in an isolated private directory, `chmod 600` on Linux. The pinned `issue_updated_at` prevents silent execution after edits to the issue; any change requires a fresh local approval. Do not take an approval decision solely from the GitHub author account or the issue title.
 
-A separate, narrowly scoped GitHub token must be provided via secure process environment as `CASTLE_GITHUB_WRITE_TOKEN`. The linked repository must have Issues: Read and write; never paste the token in chat or GitHub. **Do not repurpose `castle-gpt` Mattermost tokens.**
+The token may be provided via `CASTLE_GITHUB_WRITE_TOKEN`; if unset, the program reads `~/.config/castle-dispatch/github-write-token` after checking that it is a regular file owned by the current user and unreadable by group/other. The linked repository must have Issues: Read and write; never paste the token in chat or GitHub. **Do not repurpose `castle-gpt` Mattermost tokens.**
 
 ## Dry run (no mutation)
 ```sh
@@ -41,7 +41,7 @@ This reads the pinned issue and any existing comments for the unique `castle-dis
 ## Acceptance
 1. Local test config is explicit, protected, role-specific, revision-pinned.
 2. Dry-run does not execute or post.
-3. Apply produces actual `hostname` and the issue comment URL, using real GitHub authentication.
+3. Apply produces redacted host identity data and the issue comment URL, using real GitHub authentication.
 4. Second apply does not duplicate the comment.
 5. Reject changed revision, unknown operation, wrong role, missing token and closed issue.
 6. Verify local SQLite evidence and compare GitHub comment author with the authorized bot identity.
