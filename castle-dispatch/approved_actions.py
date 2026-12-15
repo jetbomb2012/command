@@ -159,9 +159,10 @@ def main():
                      (url,dt.datetime.now(dt.timezone.utc).isoformat(),work_key))
         conn.commit()
         results.append({"issue": number, "status": "POSTED", "url": url})
+    blocked = any(str(result.get("status", "")).startswith("BLOCKED_") for result in results)
     print(json.dumps({"role":args.role,"mode":"APPLY" if args.apply else "DRY_RUN",
                       "results":results},ensure_ascii=False))
-    return 0
+    return 2 if blocked else 0
 
 if __name__ == "__main__":
     try:
