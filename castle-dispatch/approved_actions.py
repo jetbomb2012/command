@@ -10,6 +10,7 @@ import os
 import pathlib
 import platform
 import sqlite3
+import stat
 import sys
 import urllib.request
 import urllib.error
@@ -43,10 +44,28 @@ def pages(path, token):
 
 def fixed_action(action):
     if action == "host_identity_readonly":
-        return {"hostname": platform.node(), "platform": platform.system(),
+        return {"hostname": "REDACTED", "platform": platform.system(),
                 "python": platform.python_version(),
                 "observed_utc": dt.datetime.now(dt.timezone.utc).isoformat()}
     raise RuntimeError("operation not allowlisted")
+
+def load_token():
+    token = os.environ.get("CASTLE_GITHUB_WRITE_TOKEN", "").strip()
+    if token:
+        return token
+    token_path = pathlib.Path.home() / ".config/castle-dispatch/github-write-token"
+    try:
+        info = token_path.lstat()
+    except FileNotFoundError as exc:
+        raise RuntimeError("missing token file; token value never logged") from exc
+    if not stat.S_ISREG(info.st_mode) or info.st_uid != os.getuid():
+        raise RuntimeError("token file must be a regular file owned by this user")
+    if stat.S_IMODE(info.st_mode) & 0o077:
+        raise RuntimeError("token file permissions must exclude group/other")
+    token = token_path.read_text(encoding="utf-8").strip()
+    if not token:
+        raise RuntimeError("token file is empty; token value never logged")
+    return token
 
 def main():
     p = argparse.ArgumentParser()
@@ -67,9 +86,7 @@ def main():
     entries = cfg.get("approved_actions")
     if not isinstance(entries, list):
         raise RuntimeError("approved_actions must be list")
-    token = os.environ.get("CASTLE_GITHUB_WRITE_TOKEN", "").strip()
-    if not token:
-        raise RuntimeError("missing CASTLE_GITHUB_WRITE_TOKEN; token never logged")
+    token = load_token()
     conn = sqlite3.connect(str(root / "actions.sqlite3"))
     conn.execute("""CREATE TABLE IF NOT EXISTS outcomes (
         work_key TEXT PRIMARY KEY, issue INTEGER NOT NULL, state TEXT NOT NULL,
@@ -88,11 +105,11 @@ def main():
         if "pull_request" in issue or issue.get("state") != "open":
             results.append({"issue": number, "status": "BLOCKED_NOT_OPEN_ISSUE"})
             continue
-        if issue.get("updated_at") != approved_revision:
-            results.append({"issue": number, "status": "BLOCKED_REVISION_CHANGED"})
-            continue
         if not args.apply:
-            results.append({"issue": number, "status": "DRY_RUN_APPROVED_CONFIG"})
+            if issue.get("updated_at") != approved_revision:
+                results.append({"issue": number, "status": "BLOCKED_REVISION_CHANGED"})
+            else:
+                results.append({"issue": number, "status": "DRY_RUN_APPROVED_CONFIG"})
             continue
         row = conn.execute("SELECT state,comment_url FROM outcomes WHERE work_key=?", (work_key,)).fetchone()
         if row and row[0] == "POSTED":
@@ -108,6 +125,11 @@ def main():
                           dt.datetime.now(dt.timezone.utc).isoformat()))
             conn.commit()
             results.append({"issue": number, "status": "ALREADY_POSTED", "url": existing.get("html_url")})
+            continue
+        # GitHub may advance issue.updated_at when this program posts its comment.
+        # Reconcile both local state and the unique marker before applying the revision guard.
+        if issue.get("updated_at") != approved_revision:
+            results.append({"issue": number, "status": "BLOCKED_REVISION_CHANGED"})
             continue
         # Keep durable state before action/report; do not silently retry ambiguous failures.
         if row and row[0] in ("EXECUTING", "POST_PENDING", "POST_UNCERTAIN"):
