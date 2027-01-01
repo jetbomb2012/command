@@ -1,0 +1,9 @@
+[Unit]
+Description=Castle Codex-68 GitHub Issue receiver (read-only)
+[Service]
+Type=oneshot
+ExecStart=/usr/bin/python3 @@BASE@@/receiver.py --role 68 --state-dir @@BASE@@/state
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ReadWritePaths=@@BASE@@/state
